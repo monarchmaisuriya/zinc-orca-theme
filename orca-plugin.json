@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "id": "zinc",
+  "name": "Zinc",
+  "version": "0.1.0",
+  "description": "Paseo's neutral Zinc dark palette adapted for Orca, with matching editor and terminal colors.",
+  "license": "Apache-2.0",
+  "engines": {
+    "orca": ">=1.4.281"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "zinc-dark",
+        "title": "Zinc",
+        "path": "themes/zinc.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "zinc-terminal",
+        "title": "Zinc",
+        "path": "themes/zinc-terminal.json"
+      }
+    ]
+  }
+}

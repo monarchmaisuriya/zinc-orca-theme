@@ -1,0 +1,13 @@
+Zinc for Orca
+
+Color palettes adapted from Paseo:
+Copyright (c) 2025-present Mohamed Boudra
+https://github.com/getpaseo/paseo
+Licensed under the Apache License, Version 2.0.
+
+This port changes the representation and semantic mapping of the Zinc app,
+shared dark syntax, and shared dark terminal palettes to Orca theme JSON.
+The terminal selection is composited to an opaque color for compatibility.
+Orca-specific surface and scope mappings are additions to the source palette.
+These modifications are described in README.md. The original runtime code
+is not distributed here. No affiliation or endorsement is implied.

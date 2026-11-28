@@ -1,0 +1,11 @@
+{
+  "name": "zinc-orca-theme",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paseo's Zinc dark palette adapted to Orca's native theme format.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test tests/theme.test.mjs"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#0c0c0f",
+    "--editor-surface": "#18181b",
+    "--foreground": "#fafafa",
+    "--card": "#1f1f22",
+    "--card-foreground": "#fafafa",
+    "--popover": "#27272a",
+    "--popover-foreground": "#fafafa",
+    "--primary": "#e4e4e7",
+    "--primary-foreground": "#18181b",
+    "--secondary": "#27272a",
+    "--secondary-foreground": "#fafafa",
+    "--muted": "#27272a",
+    "--muted-foreground": "#a1a1aa",
+    "--accent": "#27272a",
+    "--accent-foreground": "#fafafa",
+    "--border": "#27272a",
+    "--input": "#303036",
+    "--ring": "#d4d4d8",
+    "--sidebar": "#131316",
+    "--sidebar-foreground": "#fafafa",
+    "--sidebar-primary": "#e4e4e7",
+    "--sidebar-primary-foreground": "#18181b",
+    "--sidebar-accent": "#1f1f22",
+    "--sidebar-accent-foreground": "#fafafa",
+    "--sidebar-border": "#27272a",
+    "--sidebar-ring": "#d4d4d8",
+    "--worktree-sidebar": "#131316",
+    "--worktree-sidebar-foreground": "#fafafa",
+    "--worktree-sidebar-accent": "#1f1f22",
+    "--worktree-sidebar-accent-foreground": "#fafafa",
+    "--worktree-sidebar-border": "#27272a",
+    "--worktree-sidebar-ring": "#d4d4d8",
+    "--worktree-sidebar-active": "#27272a",
+    "--worktree-sidebar-active-border": "#303036",
+    "--host-badge": "#27272a",
+    "--host-badge-foreground": "#a1a1aa",
+    "--tab-bar": "#1f1f22",
+    "--tab-active": "#27272a",
+    "--tab-active-foreground": "#fafafa",
+    "--tab-active-indicator": "#e4e4e7",
+    "--tab-inactive": "#1f1f22",
+    "--tab-inactive-foreground": "#a1a1aa",
+    "--split-divider": "#303036",
+    "--split-divider-hover": "#a1a1aa",
+    "--chat-user-message": "#27272a",
+    "--chat-bold-foreground": "#fafafa",
+    "--chat-muted-foreground": "#a1a1aa",
+    "--chat-inline-code": "#27272a",
+    "--chat-inline-code-foreground": "#e4e4e7",
+    "--chat-code-block": "#1f1f22",
+    "--chat-selection": "#ffffff33",
+    "--chat-selection-foreground": "#fafafa",
+    "--text-link": "#a5d6ff",
+    "--theme-accent-foreground": "#18181b",
+    "--editor-selection": "#ffffff33",
+    "--diff-added": "#4ade80",
+    "--diff-removed": "#ef4444",
+    "--git-decoration-added": "#6cb17b",
+    "--git-decoration-modified": "#c09664",
+    "--git-decoration-deleted": "#d8847b",
+    "--git-decoration-renamed": "#a890d5",
+    "--git-decoration-untracked": "#6cb17b",
+    "--git-decoration-copied": "#6cb17b",
+    "--git-decoration-ignored": "#71717a"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#8b949e"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#ff7b72"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#a5d6ff"
+      }
+    },
+    { "scope": ["constant.numeric", "constant.language"], "settings": { "foreground": "#79c0ff" } },
+    { "scope": ["entity.name.function", "support.function"], "settings": { "foreground": "#d2a8ff" } },
+    { "scope": ["entity.name.type", "support.class"], "settings": { "foreground": "#ffa657" } },
+    { "scope": "support.type", "settings": { "foreground": "#ff7b72" } },
+    { "scope": "entity.name.tag", "settings": { "foreground": "#7ee787" } },
+    { "scope": ["entity.other.attribute-name", "variable.other.property"], "settings": { "foreground": "#79c0ff" } },
+    { "scope": ["variable", "punctuation"], "settings": { "foreground": "#c9d1d9" } },
+    { "scope": "keyword.operator", "settings": { "foreground": "#79c0ff" } },
+    { "scope": "string.regexp", "settings": { "foreground": "#a5d6ff" } },
+    { "scope": "constant.character.escape", "settings": { "foreground": "#79c0ff" } },
+    { "scope": "meta.preprocessor", "settings": { "foreground": "#8b949e" } },
+    { "scope": "markup.heading", "settings": { "foreground": "#79c0ff", "fontStyle": "bold" } },
+    { "scope": "markup.underline.link", "settings": { "foreground": "#a5d6ff", "fontStyle": "underline" } }
+  ]
+}
